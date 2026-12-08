@@ -46,7 +46,10 @@ SNAPSHOTS = {
         (KIT / RAW, FIVE_DATA), "v6.0/train.parquet"),
     "validation": Snapshot("validation.parquet", 1403497726,
         "6336b47e6f72662029cda39104e32804c4f806174130ea81d6a8850dc1afa5c1",
-        (KIT / RAW, FIVE_DATA, THREE / RAW), "v6.0/validation.parquet"),
+        (KIT / RAW, FIVE_DATA), "v6.0/validation.parquet"),
+    "validation-day": Snapshot("validation.parquet", 4252448,
+        "966163380acf4741f608b4a137b656b345b4efbbae2c7463b5da5bf2f920f35b",
+        (THREE / RAW,)),
     "round1399": Snapshot("round1399.parquet", 4415057,
         "eb3804799fc2ee904c9058bf2b6f1114bfb2d50c7b802e430a4e8f831827af1e",
         EXAMPLES, "v6.0/live.parquet", 1399),
@@ -119,7 +122,33 @@ def install(source, dest, spec):
         publish(staged, dest, spec)
 
 
-def restore(spec, source_dir, check):
+def restore_day(dest, source_dir, spec):
+    full = SNAPSHOTS["validation"]
+    paths = [ROOT / folder / full.filename for folder in full.folders]
+    if source_dir:
+        paths += [source_dir / full.filename, *(source_dir / folder / full.filename for folder in full.folders)]
+    source = next((p for p in paths if p.is_file() and p.stat().st_size == full.size), None)
+    if source is None:
+        raise ValueError("The three-step demo needs the 2023-01-06 slice. Supply the original full "
+                         "validation snapshot or the original validation-day.parquet via --source-dir.")
+    try:
+        import pyarrow
+        import pyarrow.parquet as pq
+    except ImportError:
+        raise ValueError("Install pyarrow==25.0.1 in this Python environment to recreate the one-day slice.") from None
+    if pyarrow.__version__ != "25.0.1":
+        raise ValueError("Use pyarrow==25.0.1 to recreate the archived one-day Parquet byte for byte.")
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=dest.parent) as scratch:
+        staged = Path(scratch) / spec.filename
+        table = pq.read_table(source, filters=[("date", "=", "2023-01-06")])
+        pq.write_table(table, staged)
+        verify(staged, spec)
+        publish(staged, dest, spec)
+
+
+def restore(name, source_dir, check):
+    spec = SNAPSHOTS[name]
     relative = [folder / spec.filename for folder in spec.folders]
     targets = [ROOT / path for path in relative]
     missing = []
@@ -136,13 +165,17 @@ def restore(spec, source_dir, check):
     if check:
         raise ValueError("Missing " + ", ".join(str(p.relative_to(ROOT)) for p in missing))
     if source is None and source_dir:
-        candidates = [source_dir / spec.filename, *(source_dir / path for path in relative)]
+        flat_name = "validation-day.parquet" if name == "validation-day" else spec.filename
+        candidates = [source_dir / flat_name, *(source_dir / path for path in relative)]
         source = next((p for p in candidates if p.is_file()), None)
         if source is not None:
             verify(source, spec)
     if source is not None:
         for dest in missing:
             install(source, dest, spec)
+        return
+    if name == "validation-day":
+        restore_day(missing[0], source_dir, spec)
         return
     if spec.dataset is None:
         raise ValueError("The reference CSV comes from the original GPU run. "
@@ -170,7 +203,7 @@ def main():
     failed = False
     for name in dict.fromkeys(args.only or SNAPSHOTS):
         try:
-            restore(SNAPSHOTS[name], args.source_dir, args.check)
+            restore(name, args.source_dir, args.check)
         except (OSError, ValueError, HTTPException) as err:
             print(f"[{name}] {err}", file=sys.stderr)
             failed = True

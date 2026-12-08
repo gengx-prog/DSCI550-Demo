@@ -38,10 +38,10 @@ python restore_windows_runtime.py
 python restore_numerai_data.py --only features round1399 round1414
 ```
 
-历史复算使用 2026 年 11 月冻结的训练集和验证集。官方验证文件会随时间更新。若要重放全部五步，请准备自己有权使用且与项目哈希一致的快照，把下面的路径换成快照所在目录。第 2 步会从原始快照重新生成三个 Feather 分区。
+历史复算使用 2026 年 11 月冻结的训练集和验证集。官方验证文件会随时间更新。若要重放全部五步，请准备自己有权使用且与项目哈希一致的快照，把下面的路径换成快照所在目录。用刚恢复的演示解释器运行，它自带 PyArrow 25.0.1，可以重建三步演示使用的 6,670 行单日验证切片。五步演示的第 2 步会从原始快照重新生成三个 Feather 分区。
 
 ```powershell
-python restore_numerai_data.py --source-dir "D:\Numerai\snapshot-2026-11"
+& ".\周二现场演示_五步流程\support\runtime\python.exe" restore_numerai_data.py --source-dir "D:\Numerai\snapshot-2026-11"
 python restore_numerai_data.py --check
 & ".\周二现场演示_五步流程\运行0_演示前检查.cmd"
 ```
