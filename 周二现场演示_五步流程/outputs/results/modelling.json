@@ -1,0 +1,94 @@
+{
+ "created": "2026-12-07T06:45:54",
+ "target": "target_jupiter_60",
+ "baseline": {
+  "parameters": {
+   "n_estimators": 300,
+   "learning_rate": 0.05,
+   "max_depth": 5,
+   "num_leaves": 31,
+   "colsample_bytree": 0.1,
+   "verbosity": -1,
+   "n_jobs": 12,
+   "random_state": 7,
+   "feature_fraction_seed": 7,
+   "bagging_seed": 7,
+   "data_random_seed": 7,
+   "deterministic": true,
+   "force_col_wise": true
+  },
+  "sample_rows": 200000,
+  "seed": 7,
+  "features": 100,
+  "fit_seconds": 1.1466920000966638,
+  "trees_identical_to_archive": true,
+  "predict_seconds": 4.375056699849665,
+  "formula_check": {
+   "date": "2026-07-31",
+   "official": 0.007116528405162018,
+   "written_out": 0.007116525707520825
+  },
+  "max_difference_from_archived_scores": 9.974659986866641e-17
+ },
+ "q79": {
+  "model": "Q79_rolling_recent_adjusted",
+  "components": 11,
+  "features": 1039,
+  "trees": 7,
+  "neural_nets": 4,
+  "shipped_quarter": "2026Q4",
+  "recheck": {
+   "date": "2023-01-06",
+   "done": true,
+   "rows": 6670,
+   "live": 0.07329189328937688,
+   "archived": 0.073295393944804,
+   "seconds": 2.122108699986711
+  }
+ },
+ "live_round": {
+  "round": 1414,
+  "source": "downloaded now",
+  "rows": 7023,
+  "date": "2026-12-04",
+  "baseline_seconds": 0.0173292001709342,
+  "q79_seconds": 1.1268309999722987,
+  "rank_agreement": 0.24975098761063558,
+  "top_decile": 702,
+  "top_decile_shared": 140
+ },
+ "scores": {
+  "tuning": {
+   "dates": 183,
+   "rows": 1211007,
+   "first": "2019-04-05",
+   "last": "2022-09-30",
+   "baseline": {
+    "mean": 0.012132702799142827,
+    "std": 0.01180215803610264,
+    "positive": 0.8579234972677595
+   },
+   "q79": {
+    "mean": 0.04141322703480992,
+    "std": 0.01591870231758027,
+    "positive": 0.994535519125683
+   }
+  },
+  "holdout": {
+   "dates": 187,
+   "rows": 1261556,
+   "first": "2023-01-06",
+   "last": "2026-07-31",
+   "baseline": {
+    "mean": 0.009496444079050202,
+    "std": 0.011800633282433998,
+    "positive": 0.8502673796791443
+   },
+   "q79": {
+    "mean": 0.03537589641805327,
+    "std": 0.01635270579270839,
+    "positive": 0.9893048128342246
+   }
+  }
+ }
+}

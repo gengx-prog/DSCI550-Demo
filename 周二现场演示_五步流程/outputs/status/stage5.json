@@ -1,0 +1,40 @@
+{
+ "number": 5,
+ "name": "Insight / decisions",
+ "lang": "en",
+ "state": "done",
+ "session": "20261207-064627-17744",
+ "pid": 17744,
+ "started": 1796654787.506267,
+ "steps": [
+  {
+   "text": "Read the date-by-date scores of both models from stage 4",
+   "detail": "370 weekly dates  ·  2,472,563 stock rows",
+   "state": "done",
+   "secs": 0.006015800172463059
+  },
+  {
+   "text": "Compare the models on the same dates: gain of Q79 over the baseline",
+   "detail": "holdout: ahead on 174 of 187 weeks  ·  mean gain +0.0259",
+   "state": "done",
+   "secs": 0.0036140999291092157
+  },
+  {
+   "text": "Check every year, and find the stretches where Q79 fell behind",
+   "detail": "Q79's mean is higher in 8 of 8 years  ·  2 stretches behind",
+   "state": "done",
+   "secs": 0.007539200130850077
+  },
+  {
+   "text": "Draw the figure",
+   "detail": "",
+   "state": "done",
+   "secs": 0.2619008000474423
+  }
+ ],
+ "last_good": {
+  "image": "G:\\DSCI-550\\DSCI550——Demo\\周二现场演示_五步流程\\outputs\\figures\\5_insight_decisions.png",
+  "when": "2026-12-07 06:40"
+ },
+ "image": "G:\\DSCI-550\\DSCI550——Demo\\周二现场演示_五步流程\\outputs\\figures\\5_insight_decisions.png"
+}

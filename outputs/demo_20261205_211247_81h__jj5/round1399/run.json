@@ -1,0 +1,8 @@
+{
+  "quarter": "2026Q4",
+  "date": "2026-11-13",
+  "rows": 7106,
+  "input_sha256": "eb3804799fc2ee904c9058bf2b6f1114bfb2d50c7b802e430a4e8f831827af1e",
+  "device": "cpu",
+  "max_rank_difference_vs_archived_gpu": 0.0011258091753447719
+}

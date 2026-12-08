@@ -1,0 +1,48 @@
+{
+  "version": "v6.0",
+  "available_files": [
+    "v6.0/features.json",
+    "v6.0/live.parquet",
+    "v6.0/live_benchmark_models.parquet",
+    "v6.0/live_example_preds.csv",
+    "v6.0/live_example_preds.parquet",
+    "v6.0/live_neutralizer.parquet",
+    "v6.0/train.parquet",
+    "v6.0/train_benchmark_models.parquet",
+    "v6.0/train_neutralizer.parquet",
+    "v6.0/validation.parquet",
+    "v6.0/validation_benchmark_models.parquet",
+    "v6.0/validation_example_preds.csv",
+    "v6.0/validation_example_preds.parquet",
+    "v6.0/validation_neutralizer.parquet"
+  ],
+  "files": [
+    {
+      "dataset": "v6.0/features.json",
+      "path": "data\\raw\\v6.0\\features.json",
+      "bytes": 47870,
+      "sha256": "ee6c00bc9d5cb78aaab986630138512945301a3c588865ad61da5d0dea5ff634",
+      "verified_at_utc": "2026-11-07T08:23:20.413378+00:00",
+      "status": "downloaded",
+      "seconds": 0.91
+    },
+    {
+      "dataset": "v6.0/train.parquet",
+      "path": "data\\raw\\v6.0\\train.parquet",
+      "bytes": 2176263434,
+      "sha256": "ac81951d1ff5925475e015d83d1252483e9c84d60f6963b2fdae7a197210bca0",
+      "verified_at_utc": "2026-11-07T08:29:04.252346+00:00",
+      "status": "downloaded",
+      "seconds": 344.75
+    },
+    {
+      "dataset": "v6.0/validation.parquet",
+      "path": "data\\raw\\v6.0\\validation.parquet",
+      "bytes": 1403497726,
+      "sha256": "6336b47e6f72662029cda39104e32804c4f806174130ea81d6a8850dc1afa5c1",
+      "verified_at_utc": "2026-11-07T08:27:52.506900+00:00",
+      "status": "downloaded",
+      "seconds": 272.09
+    }
+  ]
+}

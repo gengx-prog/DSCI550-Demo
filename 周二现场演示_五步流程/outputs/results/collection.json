@@ -1,0 +1,54 @@
+{
+ "collected_at": "2026-12-07T06:41:38",
+ "api_files": [
+  "v6.0/features.json",
+  "v6.0/live.parquet",
+  "v6.0/live_benchmark_models.parquet",
+  "v6.0/live_example_preds.csv",
+  "v6.0/live_example_preds.parquet",
+  "v6.0/live_neutralizer.parquet",
+  "v6.0/train.parquet",
+  "v6.0/train_benchmark_models.parquet",
+  "v6.0/train_neutralizer.parquet",
+  "v6.0/validation.parquet",
+  "v6.0/validation_benchmark_models.parquet",
+  "v6.0/validation_example_preds.csv",
+  "v6.0/validation_example_preds.parquet",
+  "v6.0/validation_neutralizer.parquet"
+ ],
+ "api_online": true,
+ "snapshot_downloaded_on": "2026-11-07",
+ "history": {
+  "train.parquet": {
+   "rows": 4329443,
+   "columns": 1068,
+   "bytes": 2176263434,
+   "dates": 835,
+   "first": "2003-01-03",
+   "last": "2018-12-28"
+  },
+  "validation.parquet": {
+   "rows": 2732021,
+   "columns": 1068,
+   "bytes": 1403497726,
+   "dates": 409,
+   "first": "2019-01-04",
+   "last": "2026-10-30"
+  }
+ },
+ "total_rows": 7061464,
+ "feature_sets": {
+  "small": 100,
+  "medium": 350,
+  "all": 1039,
+  "signals": 22
+ },
+ "targets": 24,
+ "live": {
+  "round": 1414,
+  "path": "G:\\DSCI-550\\DSCI550——Demo\\周二现场演示_五步流程\\outputs\\live\\round_1414.parquet",
+  "rows": 7023,
+  "date": "2026-12-04",
+  "source": "downloaded now"
+ }
+}

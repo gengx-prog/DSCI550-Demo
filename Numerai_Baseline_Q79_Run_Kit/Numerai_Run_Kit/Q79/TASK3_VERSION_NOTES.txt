@@ -1,0 +1,13 @@
+Selected Version: Q79_rolling_recent_adjusted
+
+This replaces the earlier Task 3 experiment package on the dedicated contribution branch. Only the selected Q79 inference path and its necessary component checkpoints are retained in the current directory. Earlier experiment code and local research artifacts remain preserved outside this GitHub publishing checkout; Git history is not rewritten. The teammate baseline remains byte-for-byte unchanged.
+
+Q79 combines rolling recent-tree adaptation with a fixed stable mixed reference and quarterly Pearson-tail neural signals. The recent trees append 50 rounds to each of the two original booster configurations. Recent adaptation uses 208-date windows and a declared 65-business-day cutoff. The original neural scaler, active-feature mask and full input shape are preserved, with zero-padded fixed 8,192-row inference. Final output uses country centering and continuous-feature exposure control, then percentile ranking for submission format.
+
+Recorded equal-date mean CORR is 0.0414132270 on 183 tuning dates and 0.0353758964 on 187 later prequential dates. Across the complete research process, 100 groups were completed and optimization was stopped as requested. The final tuning-leading alternative did not improve Q79's later mean, so Q79 remains the selected chronological research version. No later-only winner was substituted after seeing later results.
+
+Packaging verification: exact selected signals on five complete historical dates, exact shuffled-key reconstruction, and byte-identical 7,121-row archived-input CSV. This is a packaging/refactoring verification, not a new experiment or a new live performance result. No group 101 was started.
+
+The shipped checkpoint snapshot supports input dates in 2026Q4. It has 11 required constituent checkpoints totaling approximately 30 MB. Checkpoints use native LightGBM text and NumPy NPZ formats; the source package is not distributed as a ZIP. The prediction entry point reads official live Parquet input and writes a ranked two-column CSV plus a provenance manifest. It does not submit to Numerai.
+
+Limitations: historical data was repeatedly examined; intervals are descriptive and not adjusted for repeated selection. The 65-business-day lag is assumed, and current data snapshots do not verify the original historical publication schedule. Historical gains are not guaranteed in live rounds. The actual previously submitted E2 competition model/CSV is untouched by this GitHub update.

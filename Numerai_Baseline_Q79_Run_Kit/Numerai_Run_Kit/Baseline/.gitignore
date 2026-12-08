@@ -1,0 +1,43 @@
+# ===== Numerai data (large files, never commit) =====
+data/
+v6.0/
+*.parquet
+*.parquet.part
+*.csv.gz
+models/
+*.part
+
+results/**/predictions.parquet
+results/**/predictions_*.parquet
+
+# ===== API keys, passwords =====
+.env
+.env.*
+*.key
+secrets.json
+
+# ===== Python environment and cache =====
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== Trained models and predictions =====
+*.pkl
+*.pickle
+model.pkl
+predict.pkl
+submissions/
+
+# ===== Mac system files =====
+.DS_Store
+._*
+
+# ===== VS Code settings =====
+.vscode/
+
+# ===== Logs and temporary files =====
+*.log
+*.tmp

@@ -1,0 +1,25 @@
+{
+  "original_research_root": "Zheyu_Task3_Model_Improvement (local research archive, preserved outside publishing checkout)",
+  "selected_model": "Q79_rolling_recent_adjusted",
+  "source_artifacts": {
+    "P10_slow_features30": "results/optimization_20261108_batch1/models/P10_slow_features30.txt",
+    "P07_rows500k": "results/optimization_20261108_batch1/models/P07_rows500k.txt",
+    "P08_recent2010": "results/optimization_20261108_batch1/models/P08_recent2010.txt",
+    "S19": "results/optimization_20261108_batch2_seeds/models/S19.txt",
+    "S42": "results/optimization_20261108_batch2_seeds/models/S42.txt",
+    "recent_D03_rows1m_slow": "results/optimization_20261109_batch79_chronological_tree/models/T79_2026Q4_D03_rows1m_slow.txt",
+    "recent_D04_rows1m_reg": "results/optimization_20261109_batch79_chronological_tree/models/T79_2026Q4_D04_rows1m_reg.txt",
+    "J8a": "results/optimization_20261108_batch8_neural_scale/models/U_rows1000000_s19_e2.npz",
+    "J8b": "results/optimization_20261108_batch8_neural_scale/models/U_rows2000000_s7_e1.npz",
+    "recent_nn_7": "results/optimization_20261108_batch76_chronological_objective/models/C76_2026Q4_s7.npz",
+    "recent_nn_19": "results/optimization_20261108_batch76_chronological_objective/models/C76_2026Q4_s19.npz"
+  },
+  "source_math_sha256": {
+    "feature_exposure.py": "ae909ac45679d7b55b4fe7a6b0d42ed50ec3b05d822a598b0653cd6dc960fe2a",
+    "country_centering.py": "238f87c00285085fb4675eb449e5de49162f885eb56e6274f08a4b24b5702d09",
+    "canonical_source_exposure.py": "71de8fe3fb2c0ad1618dba91b82133404d65834d8088003af1ba5a544fe25112",
+    "source_rank_ensemble.py": "cb9cb0da1039442421ef8ce7d58b599d444be9f75f2ee67ca3cc912c55f5b63c",
+    "tree_reference_refresh.py": "83af23eb27fbfbf07df40bc7dfff2df8b242786853717ff90ed518aa735e4fca"
+  },
+  "note": "Standalone extraction removes discarded experiment dispatchers and baseline imports; numerical equivalence is checked separately. Component checkpoints are constituents of ONE composite model, not alternate versions."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "independent_scores_checked": 2220,
+  "max_absolute_CORR_error": 1.0408340855860843e-16,
+  "ensemble_rank_checks": "passed",
+  "selection_recomputed_from_tuning_only": true,
+  "archived_baseline_comparison": {
+    "matched_dates": 369,
+    "max_absolute_CORR_difference": 0.0,
+    "training_sample_hash_matches": true,
+    "note": "Snapshot/package differences can change reproduction; archived holdout was previously observed"
+  }
+}

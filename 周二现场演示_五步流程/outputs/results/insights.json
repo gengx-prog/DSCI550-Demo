@@ -1,0 +1,107 @@
+{
+ "question": "Does the change of model improve out-of-sample CORR consistently, and is it visible in live scoring yet?",
+ "periods": {
+  "tuning": {
+   "weeks": 183,
+   "ahead": 179,
+   "gain_mean": 0.029280524235667096,
+   "gain_std": 0.016516350243847885,
+   "baseline": 0.012132702799142794,
+   "q79": 0.04141322703480989,
+   "first": "2019-04-05",
+   "last": "2022-09-30"
+  },
+  "holdout": {
+   "weeks": 187,
+   "ahead": 174,
+   "gain_mean": 0.025879452339003052,
+   "gain_std": 0.017352945180114522,
+   "baseline": 0.009496444079050169,
+   "q79": 0.03537589641805322,
+   "first": "2023-01-06",
+   "last": "2026-07-31"
+  }
+ },
+ "higher_in_every_year": true,
+ "by_year": [
+  {
+   "year": 2019,
+   "weeks": 39,
+   "ahead": 38,
+   "baseline": 0.012169224793876603,
+   "q79": 0.035845178732695486
+  },
+  {
+   "year": 2020,
+   "weeks": 52,
+   "ahead": 52,
+   "baseline": 0.005876388479089921,
+   "q79": 0.0324309376130978
+  },
+  {
+   "year": 2021,
+   "weeks": 53,
+   "ahead": 53,
+   "baseline": 0.017309123425279665,
+   "q79": 0.056959666069323525
+  },
+  {
+   "year": 2022,
+   "weeks": 39,
+   "ahead": 36,
+   "baseline": 0.013403310328960144,
+   "q79": 0.03783044921127826
+  },
+  {
+   "year": 2023,
+   "weeks": 52,
+   "ahead": 45,
+   "baseline": 0.012109092038368213,
+   "q79": 0.03463824586045721
+  },
+  {
+   "year": 2024,
+   "weeks": 52,
+   "ahead": 52,
+   "baseline": 0.012576679693481245,
+   "q79": 0.04358228827050555
+  },
+  {
+   "year": 2025,
+   "weeks": 52,
+   "ahead": 46,
+   "baseline": 0.006876362934593788,
+   "q79": 0.029652111137074708
+  },
+  {
+   "year": 2026,
+   "weeks": 31,
+   "ahead": 31,
+   "baseline": 0.004342065810559114,
+   "q79": 0.03244887342703236
+  }
+ ],
+ "stretches_behind": [
+  {
+   "weeks": 7,
+   "first": "2023-03-24",
+   "last": "2023-05-19"
+  },
+  {
+   "weeks": 4,
+   "first": "2025-07-18",
+   "last": "2025-08-08"
+  }
+ ],
+ "live_round": {
+  "round": 1414,
+  "date": "2026-12-04",
+  "rows": 7023,
+  "outcome_known_about": "2027-02-26",
+  "top_decile": 702,
+  "top_decile_shared": 140,
+  "rank_agreement": 0.24975098761063558
+ },
+ "live_gain_demonstrated": false,
+ "caveat": "Q79's design was chosen on this same history; later dates are a prequential review, not an untouched holdout."
+}

@@ -1,0 +1,52 @@
+{
+ "number": 1,
+ "name": "Data collection",
+ "lang": "en",
+ "state": "done",
+ "session": "20261207-064131-74784",
+ "pid": 74784,
+ "started": 1796654491.418689,
+ "steps": [
+  {
+   "text": "Ask Numerai's public API what is available",
+   "detail": "14 files in v6.0  ·  live round 1414",
+   "state": "done",
+   "secs": 3.103876299923286
+  },
+  {
+   "text": "Download live round 1414",
+   "detail": "7,023 stocks  ·  date 2026-12-04  ·  4.4 MB",
+   "state": "done",
+   "secs": 4.08714669989422
+  },
+  {
+   "text": "Check the historical snapshot against its download manifest",
+   "detail": "3.58 GB  ·  sizes match the manifest of 2026-11-07",
+   "state": "done",
+   "secs": 0.060230900067836046
+  },
+  {
+   "text": "Read the feature dictionary (features.json)",
+   "detail": "1,039 numeric features + country  ·  24 targets",
+   "state": "done",
+   "secs": 0.0006141001358628273
+  },
+  {
+   "text": "Count the stocks on every date (7,061,464 rows)",
+   "detail": "1,244 weekly dates  ·  2003-01-03 to 2026-10-30",
+   "state": "done",
+   "secs": 0.2021866999566555
+  },
+  {
+   "text": "Draw the figure",
+   "detail": "",
+   "state": "done",
+   "secs": 0.15329689998179674
+  }
+ ],
+ "last_good": {
+  "image": "G:\\DSCI-550\\DSCI550——Demo\\周二现场演示_五步流程\\outputs\\figures\\1_data_collection.png",
+  "when": "2026-12-07 06:41"
+ },
+ "image": "G:\\DSCI-550\\DSCI550——Demo\\周二现场演示_五步流程\\outputs\\figures\\1_data_collection.png"
+}

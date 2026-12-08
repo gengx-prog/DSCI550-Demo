@@ -1,0 +1,2 @@
+﻿tuning    dates=183  Baseline=0.0121327028  Q79=0.0414132270  delta=+0.0292805242  Q79 higher=179
+holdout   dates=187  Baseline=0.0094964441  Q79=0.0353758964  delta=+0.0258794523  Q79 higher=174

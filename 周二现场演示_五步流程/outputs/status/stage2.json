@@ -1,0 +1,52 @@
+{
+ "number": 2,
+ "name": "Data processing",
+ "lang": "en",
+ "state": "done",
+ "session": "20261207-064232-76096",
+ "pid": 76096,
+ "started": 1796654552.369532,
+ "steps": [
+  {
+   "text": "Read train.parquet: every row, the columns the baseline needs",
+   "detail": "4,329,443 rows  ×  105 of 1,068 columns",
+   "state": "done",
+   "secs": 0.16650349996052682
+  },
+  {
+   "text": "Read validation.parquet",
+   "detail": "2,732,021 rows",
+   "state": "done",
+   "secs": 0.09039679984562099
+  },
+  {
+   "text": "Quality checks on all 7,061,464 rows",
+   "detail": "0 duplicate keys  ·  0 missing or illegal feature values  ·  labels in [0, 1]",
+   "state": "done",
+   "secs": 1.4170872000977397
+  },
+  {
+   "text": "Drop rows without an outcome, split by time with a 65-weekday gap",
+   "detail": "train 4,329,443  ·  tuning 1,211,007  ·  holdout 1,261,556",
+   "state": "done",
+   "secs": 0.37393390014767647
+  },
+  {
+   "text": "Save the three partitions for the next stages",
+   "detail": "6,802,006 rows  ·  100 features  ·  151 MB",
+   "state": "done",
+   "secs": 4.954107000026852
+  },
+  {
+   "text": "Draw the figure",
+   "detail": "",
+   "state": "done",
+   "secs": 0.18865260016173124
+  }
+ ],
+ "last_good": {
+  "image": "G:\\DSCI-550\\DSCI550——Demo\\周二现场演示_五步流程\\outputs\\figures\\2_data_processing.png",
+  "when": "2026-12-07 06:42"
+ },
+ "image": "G:\\DSCI-550\\DSCI550——Demo\\周二现场演示_五步流程\\outputs\\figures\\2_data_processing.png"
+}

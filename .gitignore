@@ -1,0 +1,22 @@
+# Numerai inputs are restored from the official data API.
+*.parquet
+*.feather
+features.json
+/Numerai_Baseline_Q79_Run_Kit.zip
+# The public copy in docs preserves the proposal without student email addresses.
+/DSCI550_Numerai_Project2_Proposal.pdf
+/周二现场演示_五步流程/support/mplconfig/
+
+# The Windows environments and installers are distributed with the release.
+.venv/
+runtime/
+offline_wheels/
+cuda_wheel/
+installers/
+/release-assets/
+
+__pycache__/
+*.py[co]
+.env
+.env.*
+*.part

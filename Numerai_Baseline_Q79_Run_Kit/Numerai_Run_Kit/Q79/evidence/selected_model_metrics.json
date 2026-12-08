@@ -1,0 +1,17 @@
+{
+  "model": "Q79_rolling_recent_adjusted",
+  "snapshot": "2026Q4",
+  "tuning_mean_CORR": 0.0414132270348099,
+  "later_prequential_mean_CORR": 0.0353758964180532,
+  "tuning_dates": 183,
+  "later_prequential_dates": 187,
+  "completed_experimental_groups": 100,
+  "new_experiments_for_packaging": 0,
+  "model_selection": "Retained chronological research anchor; not maximum later-only candidate selection.",
+  "historical_validation": {
+    "independent_CORR_scores": 29600,
+    "complete_native_training_replays": 60,
+    "source_validation": "optimization_20261109_batch79_chronological_tree/validation.json"
+  },
+  "limitations": "Selected chronological research model after100 groups. Reused history, assumed65-business-day label availability, not verified historical release vintages; no demonstrated live gain. This package contains only the2026Q4 snapshot of the selected composite model."
+}

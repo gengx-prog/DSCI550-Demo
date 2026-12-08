@@ -1,0 +1,70 @@
+{
+ "number": 4,
+ "name": "Analysis / machine learning",
+ "lang": "en",
+ "state": "done",
+ "session": "20261207-064554-37632",
+ "pid": 37632,
+ "started": 1796654754.720098,
+ "steps": [
+  {
+   "text": "Start the modelling libraries (LightGBM, Numerai scoring, PyTorch)",
+   "detail": "LightGBM 4.6.0  ·  PyTorch 2.12.1",
+   "state": "done",
+   "secs": 1.642651499947533
+  },
+  {
+   "text": "Draw the baseline's training sample: 200,000 train rows, seed 7",
+   "detail": "200,000 of 4,329,443 rows  ×  100 features",
+   "state": "done",
+   "secs": 0.3756230000872165
+  },
+  {
+   "text": "Train the baseline: LightGBM, 300 trees on 100 features",
+   "detail": "trained in 1.1 s  ·  identical to the archived October model",
+   "state": "done",
+   "secs": 1.1698074000887573
+  },
+  {
+   "text": "Predict every tuning and holdout row with the new model",
+   "detail": "2,472,563 predictions",
+   "state": "done",
+   "secs": 4.375074699986726
+  },
+  {
+   "text": "Score every weekly date with Numerai's CORR (official scoring code)",
+   "detail": "370 dates  ·  tuning mean 0.0121  ·  holdout mean 0.0095",
+   "state": "done",
+   "secs": 2.848544599954039
+  },
+  {
+   "text": "Load Q79's archived date-by-date scores (11 component models, trained offline)",
+   "detail": "same 370 dates  ·  tuning mean 0.0414  ·  holdout mean 0.0354",
+   "state": "done",
+   "secs": 0.0039049999322742224
+  },
+  {
+   "text": "Re-score Q79 live on 2023-01-06: 11 models, 1,039 features",
+   "detail": "6,670 stocks  ·  CORR 0.0733 live, 0.0733 in the archive",
+   "state": "done",
+   "secs": 2.2225148000288755
+  },
+  {
+   "text": "Rank live round 1414 with both models",
+   "detail": "round 1414  ·  7,023 stocks of 2026-12-04  ·  saved",
+   "state": "done",
+   "secs": 1.2402550999540836
+  },
+  {
+   "text": "Draw the figure",
+   "detail": "",
+   "state": "done",
+   "secs": 0.349956399993971
+  }
+ ],
+ "last_good": {
+  "image": "G:\\DSCI-550\\DSCI550——Demo\\周二现场演示_五步流程\\outputs\\figures\\4_analysis_machine_learning.png",
+  "when": "2026-12-07 06:45"
+ },
+ "image": "G:\\DSCI-550\\DSCI550——Demo\\周二现场演示_五步流程\\outputs\\figures\\4_analysis_machine_learning.png"
+}

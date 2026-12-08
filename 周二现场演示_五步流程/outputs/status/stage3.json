@@ -1,0 +1,46 @@
+{
+ "number": 3,
+ "name": "Exploration / visualization",
+ "lang": "en",
+ "state": "done",
+ "session": "20261207-064441-52196",
+ "pid": 52196,
+ "started": 1796654681.449668,
+ "steps": [
+  {
+   "text": "Load the train and tuning partitions from stage 2 (the holdout stays closed)",
+   "detail": "5,540,450 rows  ×  100 features",
+   "state": "done",
+   "secs": 0.24187640007585287
+  },
+  {
+   "text": "Count every combination of date, feature level and target bucket",
+   "detail": "100 features  ×  1,018 weekly dates",
+   "state": "done",
+   "secs": 2.5149827001150697
+  },
+  {
+   "text": "Describe the rows: target buckets, empty features, countries",
+   "detail": "5 buckets  ·  58 features empty at first  ·  47 countries",
+   "state": "done",
+   "secs": 0.06023230007849634
+  },
+  {
+   "text": "Correlate each feature with the target inside every date; compare train with tuning",
+   "detail": "typical |correlation| 0.0028  ·  41 of 100 change sign",
+   "state": "done",
+   "secs": 0.02741890004836023
+  },
+  {
+   "text": "Draw the figure",
+   "detail": "",
+   "state": "done",
+   "secs": 0.34188299998641014
+  }
+ ],
+ "last_good": {
+  "image": "G:\\DSCI-550\\DSCI550——Demo\\周二现场演示_五步流程\\outputs\\figures\\3_exploration_visualization.png",
+  "when": "2026-12-07 06:43"
+ },
+ "image": "G:\\DSCI-550\\DSCI550——Demo\\周二现场演示_五步流程\\outputs\\figures\\3_exploration_visualization.png"
+}
